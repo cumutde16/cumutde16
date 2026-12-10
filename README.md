@@ -20,6 +20,7 @@ I combine professional experience in AI training and model evaluation with hands
 
 | Repository | Overview |
 | --- | --- |
+| [AI Coding Agent Benchmark](https://github.com/cumutde16/ai-coding-agent-benchmark) | Python benchmark prototype for deterministic acceptance tests, candidate comparison and structured evaluation reports. |
 | [Applied Data Analysis & Visualization](https://github.com/cumutde16/vergangene-Projekte-gespeichert) | Python-based exploratory analysis, feature derivation, percentile filtering, correlation analysis and time-series visualization. |
 | [NumPy Descriptive Statistics](https://github.com/cumutde16/mean_var_std_project) | Matrix-based descriptive statistics with input validation and row, column and aggregate calculations. |
 | [Recorded Studies](https://github.com/cumutde16/recorded-studies) | Earlier web development project containing a client and a Node.js server scaffold with Express and Mongoose dependencies. |
